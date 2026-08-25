@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "tooltip-scaler",
+	"version": "${version}",
+	"name": "tooltip scaler",
+	"description": "Very low budget but sort of functional mod to change your tooltip size.",
+	"authors": [
+		"Yaruzoku"
+	],
+	"contact": {
+		"homepage": "https://github.com/Yaruzoku",
+		"sources": "-"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/tooltip-scaler/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"com.yaru.tooltipscaler.client.TooltipScalerClient"
+		],
+		"modmenu": [
+			"com.yaru.tooltipscaler.client.TooltipScalerModMenu"
+		]
+	},
+	"mixins": [
+		"tooltip-scaler.mixins.json"
+	],
+	"client": {
+		"mixins": [
+			"tooltip-scaler.client.mixins.json"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

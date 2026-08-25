@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.yaru.tooltipscaler.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+     "TooltipMixin",
+      "TooltipStorageMixin",
+      "MouseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

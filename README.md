@@ -1,0 +1,19 @@
+# Tooltip Scaler
+
+Lightweight mod that gives you control over how large item tooltips appear, making them easier to read or less intrusive depending on your setup.
+
+Originally created to make my life easier while playing Hypixel Skyblock after a mod I was using stopped updating since 1.21.11. . And also my first mod ever. :P
+
+# Features
+- Custom tooltip scaling
+- In-game configuration
+- Keybind support
+- Prevent tooltips from appearing above the top edge of the screen when opening them normally
+- Tooltip scrolling
+
+Tooltip Scaler aims to make those tooltips more comfortable to use without changing how they behave.
+
+# Compatibility
+Built for Fabric.
+
+Future versions may be supported depending on Minecraft changes. Currently working on updating to 26.2 as well and finally fixing the keybind display in configuration menu.
