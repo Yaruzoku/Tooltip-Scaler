@@ -16,4 +16,4 @@ Tooltip Scaler aims to make those tooltips more comfortable to use without chang
 # Compatibility
 Built for Fabric.
 
-Future versions may be supported depending on Minecraft changes. Currently working on updating to 26.2 as well and finally fixing the keybind display in configuration menu.
+Future versions may be supported depending on Minecraft changes. Currently working on fixing the keybind display in configuration menu.
