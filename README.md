@@ -16,4 +16,14 @@ Tooltip Scaler aims to make those tooltips more comfortable to use without chang
 # Compatibility
 Built for Fabric.
 
-Future versions may be supported depending on Minecraft changes. Currently working on updating to 26.2 as well and finally fixing the keybind display in configuration menu.
+
+### Official Distribution
+
+The only official sources for my projects and releases are:
+
+- **GitHub:** https://github.com/Yaruzoku
+- **Modrinth:** https://modrinth.com/user/Yaruzoku
+
+Any other websites hosting, distributing or listing my projects are unofficial and are not operated, maintained, or endorsed by me.
+
+I cannot guarantee the authenticity, integrity, or safety of files obtained from third-party sources. For your own safety, download my projects exclusively from the official sources listed above.
